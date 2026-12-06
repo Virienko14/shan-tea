@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/*
+  SHAN 山 — дизайн-токены.
+  Основа: рекомендации UI UX Pro Max (минимализм, редакционная типографика,
+  просторная сетка, контраст ≥ 4.5:1, reduced motion), палитра — по брифу:
+  тёплый молочный фон, глубокий зелёный, небольшие киноварные акценты.
+*/
+@theme {
+  --color-milk: #f4eee3;
+  --color-paper: #fbf8f2;
+  --color-sand: #e9e0d1;
+  --color-line: #d6cbb8;
+  --color-ink: #1b1f1a;
+  --color-ink-soft: #4b5148;
+  --color-jade-950: #0f1d17;
+  --color-jade-900: #14261e;
+  --color-jade-800: #1e3a2d;
+  --color-jade-700: #2b4d3d;
+  --color-jade-200: #c9d4c4;
+  --color-jade-100: #dfe6da;
+  --color-cinnabar: #b03a2b;
+  --color-cinnabar-dark: #8f2c20;
+  --color-cinnabar-light: #ec8a76;
+
+  --font-display: "Cormorant Garamond Variable", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-cjk: "Noto Serif SC", "Songti SC", serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-milk text-ink font-sans antialiased;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-jade-800 text-paper;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cinnabar);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  button,
+  [role="button"],
+  a,
+  label[for],
+  select {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+
+  /* У Cormorant по умолчанию старинные цифры: «10» читается как «IO» */
+  .font-display {
+    font-variant-numeric: lining-nums;
+  }
+
+  /* Лёгкая бумажная фактура: два мягких пятна, без картинок */
+  .paper-grain {
+    background-image:
+      radial-gradient(circle at 12% 18%, rgb(255 255 255 / 0.55), transparent 38%),
+      radial-gradient(circle at 88% 72%, rgb(214 203 184 / 0.35), transparent 42%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
