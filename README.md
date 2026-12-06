@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# SHAN 山 — учебный концепт сайта китайского чая
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> **Это учебный проект для портфолио, а не магазин.** Бренд SHAN вымышлен, товары не продаются,
+> цены условные, оплата и оформление заказа не подключены, данные посетителей не собираются и никуда не отправляются.
 
-Currently, two official plugins are available:
+Одностраничный сайт: каталог из четырёх чаёв с фильтром и сортировкой, карточки товаров,
+демонстрационная корзина, история бренда, гид по завариванию с таймером проливов и FAQ.
+Интерфейс на русском и английском, цены в рублях или евро (евро — по условному курсу 1 € = 100 ₽).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Технологии
 
-## React Compiler
+React 19, TypeScript, Vite, Tailwind CSS 4, Motion, lucide-react.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Запуск
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm ci
+npm run dev      # разработка, http://localhost:5173
+npm run build    # сборка в папку dist
+npm run preview  # просмотр собранной версии
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Публикация
+
+Сайт публикуется на GitHub Pages автоматически при каждом push в ветку `main`
+(см. `.github/workflows/deploy.yml`). Ключи и секреты для этого не нужны.
+
+## Источники
+
+- Фотографии — [Unsplash](https://unsplash.com) (лицензия Unsplash), загружаются с images.unsplash.com.
+- Отдельные компоненты основаны на примерах из каталога [21st.dev](https://21st.dev) — ссылки указаны в комментариях в коде.
+- Шрифты — Cormorant Garamond, Manrope, Noto Serif SC (Fontsource, SIL Open Font License).

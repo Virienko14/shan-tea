@@ -100,7 +100,7 @@ function DialogBody({ tea: source, onClose, onAdd, onBrew }: Props & { tea: Tea 
             {tea.name}
           </h2>
           <p className="mt-1 text-sm italic text-ink-soft">
-            {tea.pinyin} — {tea.origin.toLowerCase()}
+            {tea.pinyin} — {tea.origin.charAt(0).toLowerCase() + tea.origin.slice(1)}
           </p>
           <p className="mt-5 leading-relaxed text-ink">{tea.description}</p>
 

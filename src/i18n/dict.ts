@@ -37,6 +37,7 @@ const ru = {
     photoAlt: 'Скалистые горы в густом тумане, склоны покрыты лесом',
     regions: 'Уишань · Аньси · Юньнань',
     scrollHint: 'Листайте — внизу каталог, история и гид по завариванию',
+    concept: 'Учебный концепт для портфолио — не магазин. Товары не продаются.',
   },
   catalog: {
     eyebrow: 'Каталог',
@@ -89,7 +90,7 @@ const ru = {
     deliveryDemo: 'в демо не рассчитывается',
     deliveryFree: 'бесплатно',
     total: 'Итого',
-    checkout: 'Оформить заказ',
+    checkout: 'Оформить заказ (демо)',
     noteShort: 'Демо-корзина: оплата не подключена.',
     noteLong: 'Это учебный концепт: оплата и оформление не подключены, данные никуда не отправляются.',
     rate: 'Цены в евро пересчитаны по условному курсу 1 € = 100 ₽.',
@@ -247,6 +248,7 @@ const en: Dict = {
     photoAlt: 'Rocky mountains in thick fog, slopes covered with forest',
     regions: 'Wuyi · Anxi · Yunnan',
     scrollHint: 'Scroll down for the catalogue, the story and the brewing guide',
+    concept: 'A study concept for a portfolio — not a shop. Nothing is for sale.',
   },
   catalog: {
     eyebrow: 'Catalogue',
@@ -299,7 +301,7 @@ const en: Dict = {
     deliveryDemo: 'not calculated in the demo',
     deliveryFree: 'free',
     total: 'Total',
-    checkout: 'Checkout',
+    checkout: 'Checkout (demo)',
     noteShort: 'Demo cart: payment is not connected.',
     noteLong: 'This is a study concept: payment and checkout are not connected, and no data is sent anywhere.',
     rate: 'Euro prices use a notional rate of €1 = 100 ₽.',

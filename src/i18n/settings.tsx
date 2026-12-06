@@ -52,6 +52,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     const format = new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-IE', {
       style: 'currency',
       currency,
+      currencyDisplay: 'narrowSymbol', // ₽ и €, а не «RUB» в английской версии
       maximumFractionDigits: currency === 'EUR' ? 2 : 0,
       minimumFractionDigits: 0,
     })

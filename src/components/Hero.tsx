@@ -1,6 +1,6 @@
 import { useRef, type ReactNode } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
-import { ArrowDown, ArrowRight } from 'lucide-react'
+import { ArrowDown, ArrowRight, Info } from 'lucide-react'
 import { PHOTOS, photoSrcSet, photoUrl } from '@/lib/images'
 import { useSettings } from '@/i18n/context'
 import { Seal } from './Seal'
@@ -99,6 +99,10 @@ export function Hero() {
                 {t.hero.brew}
               </a>
             </div>
+            <p className="mt-6 flex items-start gap-2 text-[13px] leading-relaxed text-ink-soft">
+              <Info size={14} strokeWidth={1.8} aria-hidden="true" className="mt-0.5 shrink-0 text-cinnabar" />
+              {t.hero.concept}
+            </p>
           </motion.div>
         </div>
 
